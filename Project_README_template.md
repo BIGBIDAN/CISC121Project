@@ -23,8 +23,8 @@
 
 ## Testing (what you tried + edge cases) 
 
-### Normal ![Normal](ProkjectScreenShots/Normal.png)
-### Decimal ![Decimal](ProkjectScreenShots/Decimal.png)
+### Normal ![Normal](./ProkjectScreenShots/Normal.png)
+### Decimal ![Decimal](ProjectScreenShots/Decimal.png)
 ### duplicate ![duplicate](ProkjectScreenShots/duplicate.png)
 ### Empty_Data ![Empty_Data](ProkjectScreenShots/Empty_Data.png)
 ### Float_Not_Decimal ![Float_Not_Decimal](ProkjectScreenShots/Float_Not_Decimal.png)
