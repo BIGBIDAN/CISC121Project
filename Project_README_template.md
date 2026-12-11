@@ -53,5 +53,5 @@
 ### Sorted ![Sorted](./ProjectScreenShots/Sorted.png)
 
 ## Author & Acknowledgment (sources + AI use, if any) !!!!!
-    ChatGPT: 
+    ChatGPT: https://chatgpt.com/share/6b1c726d-ebd0-83ea-9674-8ff4c16de110
     Lecture W10L1: https://onq.queensu.ca/d2l/le/content/1200858/viewContent/7170278/View
